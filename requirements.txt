@@ -1,0 +1,3 @@
+wmi==1.5.1          # Windows CPU sensor reads via OpenHardwareMonitor
+pandas>=2.0.0       # baseline temperature statistics
+pyserial>=3.5       # NodeMCU ESP8266 serial communication
